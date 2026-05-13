@@ -1,0 +1,31 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/dict-format",
+    "crates/dict-build",
+    "crates/dict-cli",
+    "crates/dict-re",
+]
+
+[workspace.package]
+edition = "2024"
+version = "0.1.0"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/divvun/macos-dict-hack"
+
+[workspace.dependencies]
+dict-format = { path = "crates/dict-format" }
+dict-build = { path = "crates/dict-build" }
+divvun-fst = { git = "https://github.com/divvun/divvunspell" }
+
+byteorder = "1.5"
+bytes = "1.10"
+flate2 = "1.0"
+memmap2 = "0.9"
+objc2 = { version = "0.6", features = ["exception"] }
+objc2-foundation = { version = "0.3", features = ["NSArray", "NSDictionary", "NSURL", "NSData", "NSString", "NSValue", "NSObject"] }
+plist = "1.7"
+quick-xml = "0.36"
+rayon = "1.10"
+smol_str = "0.3"
+thiserror = "2.0"

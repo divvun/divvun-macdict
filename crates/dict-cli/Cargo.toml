@@ -1,0 +1,16 @@
+[package]
+name = "dict-cli"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "divvun-macdict"
+path = "src/main.rs"
+
+[dependencies]
+dict-format.workspace = true
+dict-build.workspace = true
+
+[build-dependencies]

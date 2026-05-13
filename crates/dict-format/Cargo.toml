@@ -1,0 +1,18 @@
+[package]
+name = "dict-format"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+byteorder.workspace = true
+bytes.workspace = true
+flate2.workspace = true
+memmap2.workspace = true
+plist.workspace = true
+thiserror.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2.workspace = true
+objc2-foundation.workspace = true

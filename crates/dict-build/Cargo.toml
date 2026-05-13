@@ -1,0 +1,14 @@
+[package]
+name = "dict-build"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+dict-format.workspace = true
+divvun-fst.workspace = true
+quick-xml.workspace = true
+rayon.workspace = true
+smol_str.workspace = true
+thiserror.workspace = true
